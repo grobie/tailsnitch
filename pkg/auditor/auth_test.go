@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"tailsnitch/pkg/types"
+	"github.com/Adversis/tailsnitch/pkg/types"
 )
 
 func TestCheckReusableKeys(t *testing.T) {

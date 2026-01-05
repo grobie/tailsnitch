@@ -13,8 +13,8 @@ import (
 	"strings"
 	"time"
 
-	"tailsnitch/pkg/client"
-	"tailsnitch/pkg/types"
+	"github.com/Adversis/tailsnitch/pkg/client"
+	"github.com/Adversis/tailsnitch/pkg/types"
 )
 
 // httpClientWithTimeout is used for external API calls to prevent hanging
